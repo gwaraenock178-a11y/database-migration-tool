@@ -1,0 +1,21 @@
+{
+  "name": "database-migration-tool",
+  "version": "1.0.0",
+  "description": "Production database migration runner",
+  "main": "dist/migrate.js",
+  "scripts": {
+    "migrate:up": "ts-node migrate.ts up",
+    "migrate:down": "ts-node migrate.ts down",
+    "build": "tsc",
+    "test": "jest"
+  },
+  "dependencies": {
+    "pg": "^8.11.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.0.0",
+    "@types/pg": "^8.10.0",
+    "ts-node": "^10.9.0",
+    "typescript": "^5.0.0"
+  }
+}
