@@ -3,7 +3,7 @@ import { Pool, PoolClient } from 'pg';
 interface Migration {
   version: number;
   name: string;
-  up: (client: PoolClient) => Promise<void>;
+  up: (client: PoolClient) => Pro  mise<void>;
   down: (client: PoolClient) => Promise<void>;
 }
 
